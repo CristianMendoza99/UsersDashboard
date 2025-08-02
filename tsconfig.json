@@ -1,0 +1,19 @@
+{
+  "extends": "ts-config-single-spa",
+  "compilerOptions": {
+    "jsx": "react-jsx",
+    "declarationDir": "dist",
+    "types": ["jest", "node"],
+    "baseUrl": ".",
+    "paths": {
+      "@components": [ "src/components" ],
+      "@utils": [ "src/utils" ],
+      "@interfaces": [ "src/interfaces" ],
+      "@services": [ "src/services" ],
+      "@store": [ "src/store" ]
+    }
+  },
+  "files": ["src/central-userlist.tsx"],
+  "include": ["src/**/*"],
+  "exclude": ["src/**/*.test*"]
+}
